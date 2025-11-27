@@ -1,0 +1,332 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f6f6f6;
+  color: #222;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* HEADER */
+.site-header {
+  background: #1a1a1a;
+  color: white;
+  padding-bottom: 40px;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+}
+
+/* NAV */
+.nav a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav .btn {
+  background: white;
+  color: black;
+  padding: 6px 14px;
+  border-radius: 6px;
+}
+
+.nav .outline {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  padding: 40px 0;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+/* ABOUT */
+.about {
+  margin: 30px 0;
+}
+
+/* CONTROLS */
+.controls {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.controls input,
+.controls select {
+  padding: 10px;
+  flex: 1;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+/* PRODUCT GRID */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  transition: 0.3s ease;
+  cursor: pointer;
+  border: 1px solid #ddd;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.imgwrap {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  border-radius: 10px;
+  position: relative;
+}
+
+.imgwrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hover-info {
+  position: absolute;
+  bottom: 0;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  width: 100%;
+  padding: 5px;
+  opacity: 0;
+  transition: 0.25s;
+  font-size: 14px;
+}
+
+.imgwrap:hover .hover-info {
+  opacity: 1;
+}
+
+.price {
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* MODAL */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  width: 350px;
+  border-radius: 12px;
+  position: relative;
+  text-align: center;
+}
+
+.modal-content img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: transparent;
+  border: none;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+/* FOOTER */
+.site-footer {
+  background: #111;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+/* --- Page Background (smooth black/gray gradient) --- */
+body.auth-page {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0e0e0e, #1c1c1c, #000);
+    font-family: "Poppins", sans-serif;
+    animation: bgShift 12s infinite alternate ease-in-out;
+    background-size: 200% 200%;
+}
+
+@keyframes bgShift {
+    0% { background-position: 0 0; }
+    100% { background-position: 100% 100%; }
+}
+
+/* --- Centering Container --- */
+.auth-container {
+    width: 100%;
+    max-width: 420px;
+}
+
+/* --- Auth Card --- */
+.auth-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.05);
+    transition: 0.4s;
+}
+
+/* Card Hover Glow */
+.auth-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 45px rgba(255, 255, 255, 0.12);
+}
+
+/* --- Title --- */
+.auth-card h2 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 25px;
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+/* --- Labels & Inputs --- */
+.auth-card label {
+    display: block;
+    margin-bottom: 20px;
+    font-size: 15px;
+    color: #e7e7e7;
+}
+
+.auth-card input {
+    width: 100%;
+    margin-top: 8px;
+    padding: 12px 10px;
+    font-size: 15px;
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    background: rgba(0, 0, 0, 0.2);
+    color: #fff;
+    outline: none;
+    transition: 0.35s;
+}
+
+/* Input Hover */
+.auth-card input:hover {
+    border-color: #fff;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+/* Input Focus */
+.auth-card input:focus {
+    border-color: #ffffff;
+    box-shadow: 0 0 14px rgba(255, 255, 255, 0.5);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+/* --- Submit Button --- */
+.btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    border-radius: 40px;
+    border: 2px solid #fff;
+    cursor: pointer;
+    font-size: 17px;
+    color: #000;
+    font-weight: 600;
+    letter-spacing: 1px;
+    background: #ffffff;
+    transition: 0.4s;
+}
+
+/* Button Hover: invert + glow */
+.btn:hover {
+    background: #000;
+    color: #fff;
+    box-shadow: 0 12px 25px rgba(255, 255, 255, 0.35);
+    transform: translateY(-4px);
+}
+
+/* Press */
+.btn:active {
+    transform: scale(0.96);
+}
+
+/* --- Footer Text --- */
+.auth-card p {
+    text-align: center;
+    margin-top: 20px;
+    color: #dcdcdc;
+}
+
+/* --- Links --- */
+.auth-card a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.3s;
+    margin: 0 6px;
+}
+
+.auth-card a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+}
